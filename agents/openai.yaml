@@ -1,0 +1,7 @@
+interface:
+  display_name: "Obsidian Deep Research"
+  short_description: "Obsidian research notes and reports"
+  default_prompt: "Use $obsidian-deep-research to plan and run an Obsidian-friendly deep research workflow."
+
+policy:
+  allow_implicit_invocation: true
